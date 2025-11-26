@@ -1,5 +1,5 @@
 :root{
-  --gold:#d4af37; --gold-2:#c79b1f;
+  --gold:#4B0082; --gold-2:#0A0A0A;
   --blue-deep:#0a2f7a; --blue:#0a59b2; --blue-acc:#2e7be6;
   --bg-1:#0a0b12; --bg-2:#0f1220; --bg-3:#131629;
   --surface:#151827; --border:#1f2540;
@@ -67,9 +67,9 @@ pre{margin:0; padding:14px; overflow:auto; color:#e6edf3; background:#0c1020}
 .status-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:16px}
 .status-card{display:flex; flex-direction:column; gap:6px; align-items:flex-start; background:linear-gradient(180deg, #101426, #0e1322); border:1px solid var(--border); padding:16px; border-radius:14px; position:relative}
 .status-card .dot{width:10px; height:10px; border-radius:50%; background:#888}
-.status-card .dot.green{background:#2ecc71}
-.status-card .dot.orange{background:#f1c40f}
-.status-card .dot.red{background:#e74c3c}
+.status-card .dot.green{background:#2E035A}
+.status-card .dot.orange{background:#0A0A0A}
+.status-card .dot.red{background:#0A0A0A}
 
 .info-cards{display:grid; grid-template-columns:repeat(4,1fr); gap:16px; margin-top:18px}
 @media (max-width:1000px){.info-cards{grid-template-columns:1fr 1fr}}
