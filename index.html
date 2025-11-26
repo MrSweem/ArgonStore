@@ -40,10 +40,10 @@
           <a href="#docs" class="btn btn-outline">Open Docs</a>
           <a href="https://discord.gg/an-s" target="_blank" rel="noopener" class="btn btn-gold">Join Discord</a>
         </div>
-        <div class="stats">
-          <div class="stat"><span>32MB</span><small>Max file size</small></div>
-          <div class="stat"><span>100/15m</span><small>Rate limit</small></div>
-          <div class="stat"><span>999+</span><small>Image formats</small></div>
+        <div class="members">
+          <div class="stat"><span>88</span><small>Online</small></div>
+          <div class="stat"><span>433</span><small>Offline</small></div>
+          <div class="stat"><span>15+</span><small>Orders+</small></div>
         </div>
       </div>
       <div class="hero-glow"></div>
@@ -78,7 +78,7 @@
           <div class="code-card">
             <div class="code-header">Upload (cURL)</div>
             <button class="copy-btn" data-copy="curl -X POST 'https://api.wick.ink/api/v1/upload' -H 'X-API-Key: YOUR_API_KEY' -F 'image=@/path/to/image.jpg' -F 'title=My Image'">Copy</button>
-            <pre><code>curl -X POST "https://api.wick.ink/api/v1/upload" \
+            <pre><code>curl -X POST "https://api.argon.ink/api/v1/upload" \
   -H "X-API-Key: YOUR_API_KEY" \
   -F "image=@/path/to/image.jpg" \
   -F "title=My Image"</code></pre>
@@ -92,7 +92,7 @@ const fetch = require('node-fetch');
 const fs = require('fs');
 const form = new FormData();
 form.append('image', fs.createReadStream('image.jpg'));
-const res = await fetch('https://api.wick.ink/api/v1/upload', {
+const res = await fetch('https://api.argon.ink/api/v1/upload', {
   method: 'POST', headers: { 'X-API-Key': 'YOUR_API_KEY', ...form.getHeaders() }, body: form
 });
 console.log(await res.json());</code></pre>
@@ -105,7 +105,7 @@ console.log(await res.json());</code></pre>
 headers = {"X-API-Key": "YOUR_API_KEY"}
 with open("image.jpg", "rb") as f:
     files = {"image": f}
-    r = requests.post("https://api.wick.ink/api/v1/upload", headers=headers, files=files)
+    r = requests.post("https://api.argon.ink/api/v1/upload", headers=headers, files=files)
 print(r.json())</code></pre>
           </div>
 
@@ -113,11 +113,11 @@ print(r.json())</code></pre>
             <div class="code-header">List / Stats</div>
             <pre><code># List images
 curl -H "X-API-Key: YOUR_API_KEY" \
-  "https://api.wick.ink/api/v1/images?page=1&limit=20"
+  "https://api.argon.ink/api/v1/images?page=1&limit=20"
 
 # Stats
 curl -H "X-API-Key: YOUR_API_KEY" \
-  "https://api.wick.ink/api/v1/stats"</code></pre>
+  "https://api.argon.ink/api/v1/stats"</code></pre>
           </div>
         </div>
 
@@ -130,24 +130,24 @@ curl -H "X-API-Key: YOUR_API_KEY" \
             </div>
           </article>
           <article class="info-card">
-            <div class="info-icon">🔑</div>
+            <div class="info-icon">🔨</div>
             <div>
-              <h4>Authentication</h4>
-              <p>Send header <code>X-API-Key: YOUR_API_KEY</code> with each request.</p>
+              <h4>Bots</h4>
+              <p>Send header <code>Website Bots</code> with each request.</p>
             </div>
           </article>
           <article class="info-card">
             <div class="info-icon">🌐</div>
             <div>
-              <h4>CDN</h4>
-              <p>All public links use <code>https://img.wick.ink</code>.</p>
+              <h4>links</h4>
+              <p>All public links use <code>https://img.argon.ink</code>.</p>
             </div>
           </article>
           <article class="info-card highlight">
             <div class="info-icon">💬</div>
             <div>
-              <h4>Get Your Nitro Gift</h4>
-              <p>Join our Discord to create your account and manage your nitro.</p>
+              <h4>Chats</h4>
+              <p>Join our Discord to Chats and voices.</p>
               <a href="https://discord.gg/an-s" target="_blank" rel="noopener" class="btn btn-gold small">Join Discord</a>
             </div>
           </article>
@@ -160,8 +160,8 @@ curl -H "X-API-Key: YOUR_API_KEY" \
         <h2 class="section-title">Documentation</h2>
         <div class="doc-grid fade-up">
           <article class="doc-card">
-            <h3>Authentication</h3>
-            <p>Obtain your API key through the Discord bot management panel. Send it with every request in the <code>X-API-Key</code> header.</p>
+            <h3>offers</h3>
+            <p>Obtain your website through the Discord bot management panel. Send it with every request in the <code>X-API-Key</code> header.</p>
           </article>
           <article class="doc-card">
             <h3>Upload</h3>
@@ -181,17 +181,17 @@ curl -H "X-API-Key: YOUR_API_KEY" \
 
     <section id="status" class="status section">
       <div class="container fade-up">
-        <h2 class="section-title">Service Status</h2>
+        <h2 class="section-title">Service </h2>
         <div class="status-grid">
           <div class="status-card" id="api-health">
             <div class="dot"></div>
-            <span>API</span>
+            <span>Bots</span>
             <small id="api-health-text">Checking…</small>
           </div>
           <div class="status-card">
             <div class="dot green"></div>
-            <span>CDN</span>
-            <small>Operational</small>
+            <span>Web</span>
+            <small>Good.</small>
           </div>
           <div class="status-card">
             <div class="dot green"></div>
@@ -207,7 +207,7 @@ curl -H "X-API-Key: YOUR_API_KEY" \
     <div class="container footer-inner">
       <div class="brand">
         <img src="https://cdn.discordapp.com/attachments/1442590624619565089/1443277429685878855/5aede9b933ec719543c88615765527bf.webp?ex=69287c5a&is=69272ada&hm=9b123539dac1c2e09f683918b1a4507d31513079974ffa50d62328a5147659e6&" alt="Argon Store" class="logo" />
-        <span class="brand-name">Wick Studio CDN</span>
+        <span class="brand-name">Argon Store</span>
       </div>
       <nav class="nav">
         <a href="#features">Features</a>
